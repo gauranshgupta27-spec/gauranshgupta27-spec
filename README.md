@@ -1,4 +1,4 @@
-# Hi 👋, I'm [Your Name]
+# Hi 👋, I'm Gauransh Gupta
 
 ### Python Developer | AI Enthusiast | Computer Vision Builder | Tabla Player 🥁
 
