@@ -61,7 +61,7 @@ Inspired by the futuristic gesture controls seen in Iron Man movies.
 
 🥇 Zonal Level 1st Position in Tabla
 
-🇮🇳 Participated in National-Level Tabla Competitions
+🇮🇳 Participated in DAV National Swimming Competition
 
 🎵 Passionate about Indian Classical Music
 
