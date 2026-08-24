@@ -1,6 +1,6 @@
 # Hey there 👋, I'm Gauransh Gupta
 
-### 💜 Python Developer | AI Explorer | Computer Vision Builder | Tabla Artist 🥁
+###  Python Developer | AI Explorer | Computer Vision Builder | Tabla Artist 🥁
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Python+Developer;AI+Enthusiast;Building+Cool+Stuff+with+Code;Computer+Vision+Explorer;Tabla+Player+%F0%9F%A5%81" alt="Typing SVG" />
@@ -10,7 +10,7 @@
 
 ## 🚀 About Me
 
-💜 I'm a passionate developer who loves turning ideas into reality through code.
+I'm a passionate developer who loves turning ideas into reality through code.
 
 🤖 Built a **Hand Gesture Control System** inspired by futuristic interfaces like Tony Stark's JARVIS using Python, OpenCV and AI.
 
